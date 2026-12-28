@@ -1,6 +1,6 @@
 {% set name = "utfcpp" %}
-{% set version = "5.0.1" %}
-{% set sha256 = "e9f2bf7fa5f6a0729cbdb9084658951a05016962c223924b956b1f0f1f607942" %}
+{% set version = "5.0.2" %}
+{% set sha256 = "604220addebc0728d1b63b5c9669a8eaadecfc9a87dd2fb1766d90328cd634e8" %}
 
 package:
   name: {{ name|lower }}
